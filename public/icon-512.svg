@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#06140f"/>
+  <circle cx="256" cy="256" r="168" stroke="#16d6a0" stroke-opacity="0.2" stroke-width="5"/>
+  <circle cx="256" cy="256" r="126" stroke="#16d6a0" stroke-opacity="0.1" stroke-width="3"/>
+  <circle cx="256" cy="100" r="24" fill="#16d6a0"/>
+  <circle cx="347" cy="130" r="17" fill="#16d6a0" fill-opacity="0.9"/>
+  <circle cx="404" cy="208" r="17" fill="#16d6a0" fill-opacity="0.85"/>
+  <circle cx="404" cy="304" r="17" fill="#16d6a0" fill-opacity="0.85"/>
+  <circle cx="347" cy="382" r="17" fill="#16d6a0" fill-opacity="0.85"/>
+  <circle cx="256" cy="412" r="17" fill="#16d6a0" fill-opacity="0.85"/>
+  <circle cx="165" cy="382" r="17" fill="#16d6a0" fill-opacity="0.85"/>
+  <circle cx="108" cy="304" r="17" fill="#16d6a0" fill-opacity="0.85"/>
+  <circle cx="108" cy="208" r="17" fill="#16d6a0" fill-opacity="0.85"/>
+  <circle cx="165" cy="130" r="17" fill="#16d6a0" fill-opacity="0.9"/>
+  <path d="M256 196v120M196 256h120" stroke="#f2f0e7" stroke-width="20" stroke-linecap="round"/>
+</svg>

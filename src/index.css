@@ -1,0 +1,290 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "DM Sans", "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-arabic: "Amiri", "Traditional Arabic", serif;
+  --font-urdu: "Noto Nastaliq Urdu", "Amiri", serif;
+  --font-bengali: "Noto Sans Bengali", "DM Sans", sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.875rem;
+  --background: #f5f6f1;
+  --foreground: #17231c;
+  --card: #ffffff;
+  --card-foreground: #17231c;
+  --popover: #ffffff;
+  --popover-foreground: #17231c;
+  --primary: #087f5b;
+  --primary-foreground: #ffffff;
+  --secondary: #e9f0e9;
+  --secondary-foreground: #17231c;
+  --muted: #e9f0e9;
+  --muted-foreground: #59695e;
+  --accent: #dfeae1;
+  --accent-foreground: #17231c;
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --border: #dce5dd;
+  --input: #dce5dd;
+  --ring: #087f5b;
+  --gold: #8a6a2f;
+  --ring-track: #dce5dd;
+  --lap-1: var(--primary);
+  --lap-2: #8a6500;
+  --lap-3: #a04705;
+  --lap-4: #b42318;
+  --lap-5: #7842a8;
+  --lap-6: #4c51b6;
+  --lap-7: #087da1;
+  --lap-color: var(--lap-1);
+}
+
+.dark {
+  --background: #06140f;
+  --foreground: #f2f0e7;
+  --card: #0a1e16;
+  --card-foreground: #f2f0e7;
+  --popover: #10281e;
+  --popover-foreground: #f2f0e7;
+  --primary: #16d6a0;
+  --primary-foreground: #04140d;
+  --secondary: #10281e;
+  --secondary-foreground: #f2f0e7;
+  --muted: #10281e;
+  --muted-foreground: #a3b4a8;
+  --accent: #143426;
+  --accent-foreground: #f2f0e7;
+  --destructive: #f07167;
+  --destructive-foreground: #06140f;
+  --border: #1c382c;
+  --input: #1c382c;
+  --ring: #50e6b7;
+  --gold: #c9a76b;
+  --ring-track: #143426;
+  --lap-1: var(--primary);
+  --lap-2: #fbbf24;
+  --lap-3: #fb923c;
+  --lap-4: #f87171;
+  --lap-5: #c084fc;
+  --lap-6: #818cf8;
+  --lap-7: #38bdf8;
+}
+
+.light.hc {
+  --muted-foreground: #2e3b33;
+  --border: #087f5b;
+}
+
+.dark.hc {
+  --muted-foreground: #e6e4da;
+  --border: #50e6b7;
+}
+
+* {
+  border-color: var(--border);
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  min-height: 100%;
+}
+
+html[lang="ur"] body {
+  font-family: var(--font-urdu), var(--font-sans);
+}
+
+html[lang="bn"] body {
+  font-family: var(--font-bengali), var(--font-sans);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+/* Sanctuary radial concentric ambient rings & subtle Islamic star tile */
+.sanctuary {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(circle at 50% 48%, color-mix(in oklab, var(--lap-color) 11%, transparent) 0%, transparent 45%),
+    repeating-radial-gradient(
+      circle at 50% 50%,
+      transparent 0px,
+      transparent 54px,
+      color-mix(in oklab, var(--foreground) 2.5%, transparent) 55px,
+      transparent 56px
+    );
+}
+
+.sanctuary-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 4l7 17 17 7-17 7-7 17-7-17-17-7 17-7z' fill='none' stroke='%2316d6a0' stroke-opacity='.05'/%3E%3C/svg%3E");
+}
+
+.light .sanctuary-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 4l7 17 17 7-17 7-7 17-7-17-17-7 17-7z' fill='none' stroke='%23087f5b' stroke-opacity='.055'/%3E%3C/svg%3E");
+}
+
+[data-lap="0"] { --lap-color: var(--lap-1); }
+[data-lap="1"] { --lap-color: var(--lap-2); }
+[data-lap="2"] { --lap-color: var(--lap-3); }
+[data-lap="3"] { --lap-color: var(--lap-4); }
+[data-lap="4"] { --lap-color: var(--lap-5); }
+[data-lap="5"] { --lap-color: var(--lap-6); }
+[data-lap="6"] { --lap-color: var(--lap-7); }
+
+/* Quran reader themes */
+.quran-reader[data-reader-theme="light"] {
+  --background: #f5f6f1;
+  --foreground: #17231c;
+  --card: #ffffff;
+  --muted-foreground: #59695e;
+  --border: #dce5dd;
+  --accent: #dfeae1;
+  --primary: #087f5b;
+  --primary-foreground: #ffffff;
+  --gold: #8a6a2f;
+}
+
+.quran-reader[data-reader-theme="dark"] {
+  --background: #06140f;
+  --foreground: #f2f0e7;
+  --card: #0a1e16;
+  --muted-foreground: #a3b4a8;
+  --border: #1c382c;
+  --accent: #143426;
+  --primary: #16d6a0;
+  --primary-foreground: #04140d;
+  --gold: #c9a76b;
+}
+
+.quran-reader[data-reader-theme="sepia"] {
+  --background: #f3ecdc;
+  --foreground: #2e2518;
+  --card: #faf5ea;
+  --muted-foreground: #6b5a42;
+  --border: #ddd0b7;
+  --accent: #e8dcc4;
+  --primary: #1f6b50;
+  --primary-foreground: #faf7f0;
+  --gold: #7f5d24;
+}
+
+@keyframes count-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.07); }
+  100% { transform: scale(1); }
+}
+
+@keyframes tap-ripple {
+  0% { transform: scale(0.92); opacity: 0.55; }
+  100% { transform: scale(1.48); opacity: 0; }
+}
+
+.animate-count-pop {
+  animation: count-pop 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-tap-ripple {
+  animation: tap-ripple 520ms ease-out forwards;
+}
+
+/* Honor reduced motion both from OS and user setting */
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-count-pop,
+  .animate-tap-ripple {
+    animation: none !important;
+  }
+}
+
+/* Scrollbar polish */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in oklab, var(--muted-foreground) 30%, transparent);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in oklab, var(--muted-foreground) 50%, transparent);
+}
+
+/* Custom range slider */
+input[type="range"].sanctuary-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border);
+  outline: none;
+}
+input[type="range"].sanctuary-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--primary);
+  border: 2px solid var(--background);
+  cursor: pointer;
+}
+input[type="range"].sanctuary-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--primary);
+  border: 2px solid var(--background);
+  cursor: pointer;
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Tasbih Online — Digital Tasbeeh & Dhikr",
+  "short_name": "Tasbih Online",
+  "description": "Free digital tasbih counter with Quran in 9 translations, Qibla compass, dhikr library, history, statistics, and offline support.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#06140f",
+  "theme_color": "#06140f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Counter", "url": "/" },
+    { "name": "Quran", "url": "/quran" },
+    { "name": "Qibla", "url": "/qibla" },
+    { "name": "Dhikr Library", "url": "/library" }
+  ]
+}

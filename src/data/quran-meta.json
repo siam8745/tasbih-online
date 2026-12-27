@@ -1,0 +1,1523 @@
+{
+  "surahs": [
+    {
+      "number": 1,
+      "slug": "al-faatiha",
+      "name": "سُورَةُ ٱلْفَاتِحَةِ",
+      "englishName": "Al-Faatiha",
+      "englishNameTranslation": "The Opening",
+      "numberOfAyahs": 7,
+      "revelationType": "Meccan",
+      "revelationOrder": 5
+    },
+    {
+      "number": 2,
+      "slug": "al-baqara",
+      "name": "سُورَةُ البَقَرَةِ",
+      "englishName": "Al-Baqara",
+      "englishNameTranslation": "The Cow",
+      "numberOfAyahs": 286,
+      "revelationType": "Medinan",
+      "revelationOrder": 87
+    },
+    {
+      "number": 3,
+      "slug": "aal-i-imraan",
+      "name": "سُورَةُ آلِ عِمۡرَانَ",
+      "englishName": "Aal-i-Imraan",
+      "englishNameTranslation": "The Family of Imraan",
+      "numberOfAyahs": 200,
+      "revelationType": "Medinan",
+      "revelationOrder": 89
+    },
+    {
+      "number": 4,
+      "slug": "an-nisaa",
+      "name": "سُورَةُ النِّسَاءِ",
+      "englishName": "An-Nisaa",
+      "englishNameTranslation": "The Women",
+      "numberOfAyahs": 176,
+      "revelationType": "Medinan",
+      "revelationOrder": 92
+    },
+    {
+      "number": 5,
+      "slug": "al-maaida",
+      "name": "سُورَةُ المَائـِدَةِ",
+      "englishName": "Al-Maaida",
+      "englishNameTranslation": "The Table",
+      "numberOfAyahs": 120,
+      "revelationType": "Medinan",
+      "revelationOrder": 112
+    },
+    {
+      "number": 6,
+      "slug": "al-an-aam",
+      "name": "سُورَةُ الأَنۡعَامِ",
+      "englishName": "Al-An'aam",
+      "englishNameTranslation": "The Cattle",
+      "numberOfAyahs": 165,
+      "revelationType": "Meccan",
+      "revelationOrder": 55
+    },
+    {
+      "number": 7,
+      "slug": "al-a-raaf",
+      "name": "سُورَةُ الأَعۡرَافِ",
+      "englishName": "Al-A'raaf",
+      "englishNameTranslation": "The Heights",
+      "numberOfAyahs": 206,
+      "revelationType": "Meccan",
+      "revelationOrder": 39
+    },
+    {
+      "number": 8,
+      "slug": "al-anfaal",
+      "name": "سُورَةُ الأَنفَالِ",
+      "englishName": "Al-Anfaal",
+      "englishNameTranslation": "The Spoils of War",
+      "numberOfAyahs": 75,
+      "revelationType": "Medinan",
+      "revelationOrder": 88
+    },
+    {
+      "number": 9,
+      "slug": "at-tawba",
+      "name": "سُورَةُ التَّوۡبَةِ",
+      "englishName": "At-Tawba",
+      "englishNameTranslation": "The Repentance",
+      "numberOfAyahs": 129,
+      "revelationType": "Medinan",
+      "revelationOrder": 113
+    },
+    {
+      "number": 10,
+      "slug": "yunus",
+      "name": "سُورَةُ يُونُسَ",
+      "englishName": "Yunus",
+      "englishNameTranslation": "Jonas",
+      "numberOfAyahs": 109,
+      "revelationType": "Meccan",
+      "revelationOrder": 51
+    },
+    {
+      "number": 11,
+      "slug": "hud",
+      "name": "سُورَةُ هُودٍ",
+      "englishName": "Hud",
+      "englishNameTranslation": "Hud",
+      "numberOfAyahs": 123,
+      "revelationType": "Meccan",
+      "revelationOrder": 52
+    },
+    {
+      "number": 12,
+      "slug": "yusuf",
+      "name": "سُورَةُ يُوسُفَ",
+      "englishName": "Yusuf",
+      "englishNameTranslation": "Joseph",
+      "numberOfAyahs": 111,
+      "revelationType": "Meccan",
+      "revelationOrder": 53
+    },
+    {
+      "number": 13,
+      "slug": "ar-ra-d",
+      "name": "سُورَةُ الرَّعۡدِ",
+      "englishName": "Ar-Ra'd",
+      "englishNameTranslation": "The Thunder",
+      "numberOfAyahs": 43,
+      "revelationType": "Medinan",
+      "revelationOrder": 96
+    },
+    {
+      "number": 14,
+      "slug": "ibrahim",
+      "name": "سُورَةُ إِبۡرَاهِيمَ",
+      "englishName": "Ibrahim",
+      "englishNameTranslation": "Abraham",
+      "numberOfAyahs": 52,
+      "revelationType": "Meccan",
+      "revelationOrder": 72
+    },
+    {
+      "number": 15,
+      "slug": "al-hijr",
+      "name": "سُورَةُ الحِجۡرِ",
+      "englishName": "Al-Hijr",
+      "englishNameTranslation": "The Rock",
+      "numberOfAyahs": 99,
+      "revelationType": "Meccan",
+      "revelationOrder": 54
+    },
+    {
+      "number": 16,
+      "slug": "an-nahl",
+      "name": "سُورَةُ النَّحۡلِ",
+      "englishName": "An-Nahl",
+      "englishNameTranslation": "The Bee",
+      "numberOfAyahs": 128,
+      "revelationType": "Meccan",
+      "revelationOrder": 70
+    },
+    {
+      "number": 17,
+      "slug": "al-israa",
+      "name": "سُورَةُ الإِسۡرَاءِ",
+      "englishName": "Al-Israa",
+      "englishNameTranslation": "The Night Journey",
+      "numberOfAyahs": 111,
+      "revelationType": "Meccan",
+      "revelationOrder": 50
+    },
+    {
+      "number": 18,
+      "slug": "al-kahf",
+      "name": "سُورَةُ الكَهۡفِ",
+      "englishName": "Al-Kahf",
+      "englishNameTranslation": "The Cave",
+      "numberOfAyahs": 110,
+      "revelationType": "Meccan",
+      "revelationOrder": 69
+    },
+    {
+      "number": 19,
+      "slug": "maryam",
+      "name": "سُورَةُ مَرۡيَمَ",
+      "englishName": "Maryam",
+      "englishNameTranslation": "Mary",
+      "numberOfAyahs": 98,
+      "revelationType": "Meccan",
+      "revelationOrder": 44
+    },
+    {
+      "number": 20,
+      "slug": "taa-haa",
+      "name": "سُورَةُ طه",
+      "englishName": "Taa-Haa",
+      "englishNameTranslation": "Taa-Haa",
+      "numberOfAyahs": 135,
+      "revelationType": "Meccan",
+      "revelationOrder": 45
+    },
+    {
+      "number": 21,
+      "slug": "al-anbiyaa",
+      "name": "سُورَةُ الأَنبِيَاءِ",
+      "englishName": "Al-Anbiyaa",
+      "englishNameTranslation": "The Prophets",
+      "numberOfAyahs": 112,
+      "revelationType": "Meccan",
+      "revelationOrder": 73
+    },
+    {
+      "number": 22,
+      "slug": "al-hajj",
+      "name": "سُورَةُ الحَجِّ",
+      "englishName": "Al-Hajj",
+      "englishNameTranslation": "The Pilgrimage",
+      "numberOfAyahs": 78,
+      "revelationType": "Medinan",
+      "revelationOrder": 103
+    },
+    {
+      "number": 23,
+      "slug": "al-muminoon",
+      "name": "سُورَةُ المُؤۡمِنُونَ",
+      "englishName": "Al-Muminoon",
+      "englishNameTranslation": "The Believers",
+      "numberOfAyahs": 118,
+      "revelationType": "Meccan",
+      "revelationOrder": 74
+    },
+    {
+      "number": 24,
+      "slug": "an-noor",
+      "name": "سُورَةُ النُّورِ",
+      "englishName": "An-Noor",
+      "englishNameTranslation": "The Light",
+      "numberOfAyahs": 64,
+      "revelationType": "Medinan",
+      "revelationOrder": 102
+    },
+    {
+      "number": 25,
+      "slug": "al-furqaan",
+      "name": "سُورَةُ الفُرۡقَانِ",
+      "englishName": "Al-Furqaan",
+      "englishNameTranslation": "The Criterion",
+      "numberOfAyahs": 77,
+      "revelationType": "Meccan",
+      "revelationOrder": 42
+    },
+    {
+      "number": 26,
+      "slug": "ash-shu-araa",
+      "name": "سُورَةُ الشُّعَرَاءِ",
+      "englishName": "Ash-Shu'araa",
+      "englishNameTranslation": "The Poets",
+      "numberOfAyahs": 227,
+      "revelationType": "Meccan",
+      "revelationOrder": 47
+    },
+    {
+      "number": 27,
+      "slug": "an-naml",
+      "name": "سُورَةُ النَّمۡلِ",
+      "englishName": "An-Naml",
+      "englishNameTranslation": "The Ant",
+      "numberOfAyahs": 93,
+      "revelationType": "Meccan",
+      "revelationOrder": 48
+    },
+    {
+      "number": 28,
+      "slug": "al-qasas",
+      "name": "سُورَةُ القَصَصِ",
+      "englishName": "Al-Qasas",
+      "englishNameTranslation": "The Stories",
+      "numberOfAyahs": 88,
+      "revelationType": "Meccan",
+      "revelationOrder": 49
+    },
+    {
+      "number": 29,
+      "slug": "al-ankaboot",
+      "name": "سُورَةُ العَنكَبُوتِ",
+      "englishName": "Al-Ankaboot",
+      "englishNameTranslation": "The Spider",
+      "numberOfAyahs": 69,
+      "revelationType": "Meccan",
+      "revelationOrder": 85
+    },
+    {
+      "number": 30,
+      "slug": "ar-room",
+      "name": "سُورَةُ الرُّومِ",
+      "englishName": "Ar-Room",
+      "englishNameTranslation": "The Romans",
+      "numberOfAyahs": 60,
+      "revelationType": "Meccan",
+      "revelationOrder": 84
+    },
+    {
+      "number": 31,
+      "slug": "luqman",
+      "name": "سُورَةُ لُقۡمَانَ",
+      "englishName": "Luqman",
+      "englishNameTranslation": "Luqman",
+      "numberOfAyahs": 34,
+      "revelationType": "Meccan",
+      "revelationOrder": 57
+    },
+    {
+      "number": 32,
+      "slug": "as-sajda",
+      "name": "سُورَةُ السَّجۡدَةِ",
+      "englishName": "As-Sajda",
+      "englishNameTranslation": "The Prostration",
+      "numberOfAyahs": 30,
+      "revelationType": "Meccan",
+      "revelationOrder": 75
+    },
+    {
+      "number": 33,
+      "slug": "al-ahzaab",
+      "name": "سُورَةُ الأَحۡزَابِ",
+      "englishName": "Al-Ahzaab",
+      "englishNameTranslation": "The Clans",
+      "numberOfAyahs": 73,
+      "revelationType": "Medinan",
+      "revelationOrder": 90
+    },
+    {
+      "number": 34,
+      "slug": "saba",
+      "name": "سُورَةُ سَبَإٍ",
+      "englishName": "Saba",
+      "englishNameTranslation": "Sheba",
+      "numberOfAyahs": 54,
+      "revelationType": "Meccan",
+      "revelationOrder": 58
+    },
+    {
+      "number": 35,
+      "slug": "faatir",
+      "name": "سُورَةُ فَاطِرٍ",
+      "englishName": "Faatir",
+      "englishNameTranslation": "The Originator",
+      "numberOfAyahs": 45,
+      "revelationType": "Meccan",
+      "revelationOrder": 43
+    },
+    {
+      "number": 36,
+      "slug": "yaseen",
+      "name": "سُورَةُ يسٓ",
+      "englishName": "Yaseen",
+      "englishNameTranslation": "Yaseen",
+      "numberOfAyahs": 83,
+      "revelationType": "Meccan",
+      "revelationOrder": 41
+    },
+    {
+      "number": 37,
+      "slug": "as-saaffaat",
+      "name": "سُورَةُ الصَّافَّاتِ",
+      "englishName": "As-Saaffaat",
+      "englishNameTranslation": "Those drawn up in Ranks",
+      "numberOfAyahs": 182,
+      "revelationType": "Meccan",
+      "revelationOrder": 56
+    },
+    {
+      "number": 38,
+      "slug": "saad",
+      "name": "سُورَةُ صٓ",
+      "englishName": "Saad",
+      "englishNameTranslation": "The letter Saad",
+      "numberOfAyahs": 88,
+      "revelationType": "Meccan",
+      "revelationOrder": 38
+    },
+    {
+      "number": 39,
+      "slug": "az-zumar",
+      "name": "سُورَةُ الزُّمَرِ",
+      "englishName": "Az-Zumar",
+      "englishNameTranslation": "The Groups",
+      "numberOfAyahs": 75,
+      "revelationType": "Meccan",
+      "revelationOrder": 59
+    },
+    {
+      "number": 40,
+      "slug": "ghafir",
+      "name": "سُورَةُ غَافِرٍ",
+      "englishName": "Ghafir",
+      "englishNameTranslation": "The Forgiver",
+      "numberOfAyahs": 85,
+      "revelationType": "Meccan",
+      "revelationOrder": 60
+    },
+    {
+      "number": 41,
+      "slug": "fussilat",
+      "name": "سُورَةُ فُصِّلَتۡ",
+      "englishName": "Fussilat",
+      "englishNameTranslation": "Explained in detail",
+      "numberOfAyahs": 54,
+      "revelationType": "Meccan",
+      "revelationOrder": 61
+    },
+    {
+      "number": 42,
+      "slug": "ash-shura",
+      "name": "سُورَةُ الشُّورَىٰ",
+      "englishName": "Ash-Shura",
+      "englishNameTranslation": "Consultation",
+      "numberOfAyahs": 53,
+      "revelationType": "Meccan",
+      "revelationOrder": 62
+    },
+    {
+      "number": 43,
+      "slug": "az-zukhruf",
+      "name": "سُورَةُ الزُّخۡرُفِ",
+      "englishName": "Az-Zukhruf",
+      "englishNameTranslation": "Ornaments of gold",
+      "numberOfAyahs": 89,
+      "revelationType": "Meccan",
+      "revelationOrder": 63
+    },
+    {
+      "number": 44,
+      "slug": "ad-dukhaan",
+      "name": "سُورَةُ الدُّخَانِ",
+      "englishName": "Ad-Dukhaan",
+      "englishNameTranslation": "The Smoke",
+      "numberOfAyahs": 59,
+      "revelationType": "Meccan",
+      "revelationOrder": 64
+    },
+    {
+      "number": 45,
+      "slug": "al-jaathiya",
+      "name": "سُورَةُ الجَاثِيَةِ",
+      "englishName": "Al-Jaathiya",
+      "englishNameTranslation": "Crouching",
+      "numberOfAyahs": 37,
+      "revelationType": "Meccan",
+      "revelationOrder": 65
+    },
+    {
+      "number": 46,
+      "slug": "al-ahqaf",
+      "name": "سُورَةُ الأَحۡقَافِ",
+      "englishName": "Al-Ahqaf",
+      "englishNameTranslation": "The Dunes",
+      "numberOfAyahs": 35,
+      "revelationType": "Meccan",
+      "revelationOrder": 66
+    },
+    {
+      "number": 47,
+      "slug": "muhammad",
+      "name": "سُورَةُ مُحَمَّدٍ",
+      "englishName": "Muhammad",
+      "englishNameTranslation": "Muhammad",
+      "numberOfAyahs": 38,
+      "revelationType": "Medinan",
+      "revelationOrder": 95
+    },
+    {
+      "number": 48,
+      "slug": "al-fath",
+      "name": "سُورَةُ الفَتۡحِ",
+      "englishName": "Al-Fath",
+      "englishNameTranslation": "The Victory",
+      "numberOfAyahs": 29,
+      "revelationType": "Medinan",
+      "revelationOrder": 111
+    },
+    {
+      "number": 49,
+      "slug": "al-hujuraat",
+      "name": "سُورَةُ الحُجُرَاتِ",
+      "englishName": "Al-Hujuraat",
+      "englishNameTranslation": "The Inner Apartments",
+      "numberOfAyahs": 18,
+      "revelationType": "Medinan",
+      "revelationOrder": 106
+    },
+    {
+      "number": 50,
+      "slug": "qaaf",
+      "name": "سُورَةُ قٓ",
+      "englishName": "Qaaf",
+      "englishNameTranslation": "The letter Qaaf",
+      "numberOfAyahs": 45,
+      "revelationType": "Meccan",
+      "revelationOrder": 34
+    },
+    {
+      "number": 51,
+      "slug": "adh-dhaariyat",
+      "name": "سُورَةُ الذَّارِيَاتِ",
+      "englishName": "Adh-Dhaariyat",
+      "englishNameTranslation": "The Winnowing Winds",
+      "numberOfAyahs": 60,
+      "revelationType": "Meccan",
+      "revelationOrder": 67
+    },
+    {
+      "number": 52,
+      "slug": "at-tur",
+      "name": "سُورَةُ الطُّورِ",
+      "englishName": "At-Tur",
+      "englishNameTranslation": "The Mount",
+      "numberOfAyahs": 49,
+      "revelationType": "Meccan",
+      "revelationOrder": 76
+    },
+    {
+      "number": 53,
+      "slug": "an-najm",
+      "name": "سُورَةُ النَّجۡمِ",
+      "englishName": "An-Najm",
+      "englishNameTranslation": "The Star",
+      "numberOfAyahs": 62,
+      "revelationType": "Meccan",
+      "revelationOrder": 23
+    },
+    {
+      "number": 54,
+      "slug": "al-qamar",
+      "name": "سُورَةُ القَمَرِ",
+      "englishName": "Al-Qamar",
+      "englishNameTranslation": "The Moon",
+      "numberOfAyahs": 55,
+      "revelationType": "Meccan",
+      "revelationOrder": 37
+    },
+    {
+      "number": 55,
+      "slug": "ar-rahmaan",
+      "name": "سُورَةُ الرَّحۡمَٰن",
+      "englishName": "Ar-Rahmaan",
+      "englishNameTranslation": "The Beneficent",
+      "numberOfAyahs": 78,
+      "revelationType": "Medinan",
+      "revelationOrder": 97
+    },
+    {
+      "number": 56,
+      "slug": "al-waaqia",
+      "name": "سُورَةُ الوَاقِعَةِ",
+      "englishName": "Al-Waaqia",
+      "englishNameTranslation": "The Inevitable",
+      "numberOfAyahs": 96,
+      "revelationType": "Meccan",
+      "revelationOrder": 46
+    },
+    {
+      "number": 57,
+      "slug": "al-hadid",
+      "name": "سُورَةُ الحَدِيدِ",
+      "englishName": "Al-Hadid",
+      "englishNameTranslation": "The Iron",
+      "numberOfAyahs": 29,
+      "revelationType": "Medinan",
+      "revelationOrder": 94
+    },
+    {
+      "number": 58,
+      "slug": "al-mujaadila",
+      "name": "سُورَةُ المُجَادلَةِ",
+      "englishName": "Al-Mujaadila",
+      "englishNameTranslation": "The Pleading Woman",
+      "numberOfAyahs": 22,
+      "revelationType": "Medinan",
+      "revelationOrder": 105
+    },
+    {
+      "number": 59,
+      "slug": "al-hashr",
+      "name": "سُورَةُ الحَشۡرِ",
+      "englishName": "Al-Hashr",
+      "englishNameTranslation": "The Exile",
+      "numberOfAyahs": 24,
+      "revelationType": "Medinan",
+      "revelationOrder": 101
+    },
+    {
+      "number": 60,
+      "slug": "al-mumtahana",
+      "name": "سُورَةُ المُمۡتَحنَةِ",
+      "englishName": "Al-Mumtahana",
+      "englishNameTranslation": "She that is to be examined",
+      "numberOfAyahs": 13,
+      "revelationType": "Medinan",
+      "revelationOrder": 91
+    },
+    {
+      "number": 61,
+      "slug": "as-saff",
+      "name": "سُورَةُ الصَّفِّ",
+      "englishName": "As-Saff",
+      "englishNameTranslation": "The Ranks",
+      "numberOfAyahs": 14,
+      "revelationType": "Medinan",
+      "revelationOrder": 109
+    },
+    {
+      "number": 62,
+      "slug": "al-jumu-a",
+      "name": "سُورَةُ الجُمُعَةِ",
+      "englishName": "Al-Jumu'a",
+      "englishNameTranslation": "Friday",
+      "numberOfAyahs": 11,
+      "revelationType": "Medinan",
+      "revelationOrder": 110
+    },
+    {
+      "number": 63,
+      "slug": "al-munaafiqoon",
+      "name": "سُورَةُ المُنَافِقُونَ",
+      "englishName": "Al-Munaafiqoon",
+      "englishNameTranslation": "The Hypocrites",
+      "numberOfAyahs": 11,
+      "revelationType": "Medinan",
+      "revelationOrder": 104
+    },
+    {
+      "number": 64,
+      "slug": "at-taghaabun",
+      "name": "سُورَةُ التَّغَابُنِ",
+      "englishName": "At-Taghaabun",
+      "englishNameTranslation": "Mutual Disillusion",
+      "numberOfAyahs": 18,
+      "revelationType": "Medinan",
+      "revelationOrder": 108
+    },
+    {
+      "number": 65,
+      "slug": "at-talaaq",
+      "name": "سُورَةُ الطَّلَاقِ",
+      "englishName": "At-Talaaq",
+      "englishNameTranslation": "Divorce",
+      "numberOfAyahs": 12,
+      "revelationType": "Medinan",
+      "revelationOrder": 99
+    },
+    {
+      "number": 66,
+      "slug": "at-tahrim",
+      "name": "سُورَةُ التَّحۡرِيمِ",
+      "englishName": "At-Tahrim",
+      "englishNameTranslation": "The Prohibition",
+      "numberOfAyahs": 12,
+      "revelationType": "Medinan",
+      "revelationOrder": 107
+    },
+    {
+      "number": 67,
+      "slug": "al-mulk",
+      "name": "سُورَةُ المُلۡكِ",
+      "englishName": "Al-Mulk",
+      "englishNameTranslation": "The Sovereignty",
+      "numberOfAyahs": 30,
+      "revelationType": "Meccan",
+      "revelationOrder": 77
+    },
+    {
+      "number": 68,
+      "slug": "al-qalam",
+      "name": "سُورَةُ القَلَمِ",
+      "englishName": "Al-Qalam",
+      "englishNameTranslation": "The Pen",
+      "numberOfAyahs": 52,
+      "revelationType": "Meccan",
+      "revelationOrder": 2
+    },
+    {
+      "number": 69,
+      "slug": "al-haaqqa",
+      "name": "سُورَةُ الحَاقَّةِ",
+      "englishName": "Al-Haaqqa",
+      "englishNameTranslation": "The Reality",
+      "numberOfAyahs": 52,
+      "revelationType": "Meccan",
+      "revelationOrder": 78
+    },
+    {
+      "number": 70,
+      "slug": "al-ma-aarij",
+      "name": "سُورَةُ المَعَارِجِ",
+      "englishName": "Al-Ma'aarij",
+      "englishNameTranslation": "The Ascending Stairways",
+      "numberOfAyahs": 44,
+      "revelationType": "Meccan",
+      "revelationOrder": 79
+    },
+    {
+      "number": 71,
+      "slug": "nooh",
+      "name": "سُورَةُ نُوحٍ",
+      "englishName": "Nooh",
+      "englishNameTranslation": "Noah",
+      "numberOfAyahs": 28,
+      "revelationType": "Meccan",
+      "revelationOrder": 71
+    },
+    {
+      "number": 72,
+      "slug": "al-jinn",
+      "name": "سُورَةُ الجِنِّ",
+      "englishName": "Al-Jinn",
+      "englishNameTranslation": "The Jinn",
+      "numberOfAyahs": 28,
+      "revelationType": "Meccan",
+      "revelationOrder": 40
+    },
+    {
+      "number": 73,
+      "slug": "al-muzzammil",
+      "name": "سُورَةُ المُزَّمِّلِ",
+      "englishName": "Al-Muzzammil",
+      "englishNameTranslation": "The Enshrouded One",
+      "numberOfAyahs": 20,
+      "revelationType": "Meccan",
+      "revelationOrder": 3
+    },
+    {
+      "number": 74,
+      "slug": "al-muddaththir",
+      "name": "سُورَةُ المُدَّثِّرِ",
+      "englishName": "Al-Muddaththir",
+      "englishNameTranslation": "The Cloaked One",
+      "numberOfAyahs": 56,
+      "revelationType": "Meccan",
+      "revelationOrder": 4
+    },
+    {
+      "number": 75,
+      "slug": "al-qiyaama",
+      "name": "سُورَةُ القِيَامَةِ",
+      "englishName": "Al-Qiyaama",
+      "englishNameTranslation": "The Resurrection",
+      "numberOfAyahs": 40,
+      "revelationType": "Meccan",
+      "revelationOrder": 31
+    },
+    {
+      "number": 76,
+      "slug": "al-insaan",
+      "name": "سُورَةُ الإِنسَانِ",
+      "englishName": "Al-Insaan",
+      "englishNameTranslation": "Man",
+      "numberOfAyahs": 31,
+      "revelationType": "Medinan",
+      "revelationOrder": 98
+    },
+    {
+      "number": 77,
+      "slug": "al-mursalaat",
+      "name": "سُورَةُ المُرۡسَلَاتِ",
+      "englishName": "Al-Mursalaat",
+      "englishNameTranslation": "The Emissaries",
+      "numberOfAyahs": 50,
+      "revelationType": "Meccan",
+      "revelationOrder": 33
+    },
+    {
+      "number": 78,
+      "slug": "an-naba",
+      "name": "سُورَةُ النَّبَإِ",
+      "englishName": "An-Naba",
+      "englishNameTranslation": "The Announcement",
+      "numberOfAyahs": 40,
+      "revelationType": "Meccan",
+      "revelationOrder": 80
+    },
+    {
+      "number": 79,
+      "slug": "an-naazi-aat",
+      "name": "سُورَةُ النَّازِعَاتِ",
+      "englishName": "An-Naazi'aat",
+      "englishNameTranslation": "Those who drag forth",
+      "numberOfAyahs": 46,
+      "revelationType": "Meccan",
+      "revelationOrder": 81
+    },
+    {
+      "number": 80,
+      "slug": "abasa",
+      "name": "سُورَةُ عَبَسَ",
+      "englishName": "Abasa",
+      "englishNameTranslation": "He frowned",
+      "numberOfAyahs": 42,
+      "revelationType": "Meccan",
+      "revelationOrder": 24
+    },
+    {
+      "number": 81,
+      "slug": "at-takwir",
+      "name": "سُورَةُ التَّكۡوِيرِ",
+      "englishName": "At-Takwir",
+      "englishNameTranslation": "The Overthrowing",
+      "numberOfAyahs": 29,
+      "revelationType": "Meccan",
+      "revelationOrder": 7
+    },
+    {
+      "number": 82,
+      "slug": "al-infitaar",
+      "name": "سُورَةُ الانفِطَارِ",
+      "englishName": "Al-Infitaar",
+      "englishNameTranslation": "The Cleaving",
+      "numberOfAyahs": 19,
+      "revelationType": "Meccan",
+      "revelationOrder": 82
+    },
+    {
+      "number": 83,
+      "slug": "al-mutaffifin",
+      "name": "سُورَةُ المُطَفِّفِينَ",
+      "englishName": "Al-Mutaffifin",
+      "englishNameTranslation": "Defrauding",
+      "numberOfAyahs": 36,
+      "revelationType": "Meccan",
+      "revelationOrder": 86
+    },
+    {
+      "number": 84,
+      "slug": "al-inshiqaaq",
+      "name": "سُورَةُ الانشِقَاقِ",
+      "englishName": "Al-Inshiqaaq",
+      "englishNameTranslation": "The Splitting Open",
+      "numberOfAyahs": 25,
+      "revelationType": "Meccan",
+      "revelationOrder": 83
+    },
+    {
+      "number": 85,
+      "slug": "al-burooj",
+      "name": "سُورَةُ البُرُوجِ",
+      "englishName": "Al-Burooj",
+      "englishNameTranslation": "The Constellations",
+      "numberOfAyahs": 22,
+      "revelationType": "Meccan",
+      "revelationOrder": 27
+    },
+    {
+      "number": 86,
+      "slug": "at-taariq",
+      "name": "سُورَةُ الطَّارِقِ",
+      "englishName": "At-Taariq",
+      "englishNameTranslation": "The Morning Star",
+      "numberOfAyahs": 17,
+      "revelationType": "Meccan",
+      "revelationOrder": 36
+    },
+    {
+      "number": 87,
+      "slug": "al-a-laa",
+      "name": "سُورَةُ الأَعۡلَىٰ",
+      "englishName": "Al-A'laa",
+      "englishNameTranslation": "The Most High",
+      "numberOfAyahs": 19,
+      "revelationType": "Meccan",
+      "revelationOrder": 8
+    },
+    {
+      "number": 88,
+      "slug": "al-ghaashiya",
+      "name": "سُورَةُ الغَاشِيَةِ",
+      "englishName": "Al-Ghaashiya",
+      "englishNameTranslation": "The Overwhelming",
+      "numberOfAyahs": 26,
+      "revelationType": "Meccan",
+      "revelationOrder": 68
+    },
+    {
+      "number": 89,
+      "slug": "al-fajr",
+      "name": "سُورَةُ الفَجۡرِ",
+      "englishName": "Al-Fajr",
+      "englishNameTranslation": "The Dawn",
+      "numberOfAyahs": 30,
+      "revelationType": "Meccan",
+      "revelationOrder": 10
+    },
+    {
+      "number": 90,
+      "slug": "al-balad",
+      "name": "سُورَةُ البَلَدِ",
+      "englishName": "Al-Balad",
+      "englishNameTranslation": "The City",
+      "numberOfAyahs": 20,
+      "revelationType": "Meccan",
+      "revelationOrder": 35
+    },
+    {
+      "number": 91,
+      "slug": "ash-shams",
+      "name": "سُورَةُ الشَّمۡسِ",
+      "englishName": "Ash-Shams",
+      "englishNameTranslation": "The Sun",
+      "numberOfAyahs": 15,
+      "revelationType": "Meccan",
+      "revelationOrder": 26
+    },
+    {
+      "number": 92,
+      "slug": "al-lail",
+      "name": "سُورَةُ اللَّيۡلِ",
+      "englishName": "Al-Lail",
+      "englishNameTranslation": "The Night",
+      "numberOfAyahs": 21,
+      "revelationType": "Meccan",
+      "revelationOrder": 9
+    },
+    {
+      "number": 93,
+      "slug": "ad-dhuhaa",
+      "name": "سُورَةُ الضُّحَىٰ",
+      "englishName": "Ad-Dhuhaa",
+      "englishNameTranslation": "The Morning Hours",
+      "numberOfAyahs": 11,
+      "revelationType": "Meccan",
+      "revelationOrder": 11
+    },
+    {
+      "number": 94,
+      "slug": "ash-sharh",
+      "name": "سُورَةُ الشَّرۡحِ",
+      "englishName": "Ash-Sharh",
+      "englishNameTranslation": "The Consolation",
+      "numberOfAyahs": 8,
+      "revelationType": "Meccan",
+      "revelationOrder": 12
+    },
+    {
+      "number": 95,
+      "slug": "at-tin",
+      "name": "سُورَةُ التِّينِ",
+      "englishName": "At-Tin",
+      "englishNameTranslation": "The Fig",
+      "numberOfAyahs": 8,
+      "revelationType": "Meccan",
+      "revelationOrder": 28
+    },
+    {
+      "number": 96,
+      "slug": "al-alaq",
+      "name": "سُورَةُ العَلَقِ",
+      "englishName": "Al-Alaq",
+      "englishNameTranslation": "The Clot",
+      "numberOfAyahs": 19,
+      "revelationType": "Meccan",
+      "revelationOrder": 1
+    },
+    {
+      "number": 97,
+      "slug": "al-qadr",
+      "name": "سُورَةُ القَدۡرِ",
+      "englishName": "Al-Qadr",
+      "englishNameTranslation": "The Power, Fate",
+      "numberOfAyahs": 5,
+      "revelationType": "Meccan",
+      "revelationOrder": 25
+    },
+    {
+      "number": 98,
+      "slug": "al-bayyina",
+      "name": "سُورَةُ البَيِّنَةِ",
+      "englishName": "Al-Bayyina",
+      "englishNameTranslation": "The Evidence",
+      "numberOfAyahs": 8,
+      "revelationType": "Medinan",
+      "revelationOrder": 100
+    },
+    {
+      "number": 99,
+      "slug": "az-zalzala",
+      "name": "سُورَةُ الزَّلۡزَلَةِ",
+      "englishName": "Az-Zalzala",
+      "englishNameTranslation": "The Earthquake",
+      "numberOfAyahs": 8,
+      "revelationType": "Medinan",
+      "revelationOrder": 93
+    },
+    {
+      "number": 100,
+      "slug": "al-aadiyaat",
+      "name": "سُورَةُ العَادِيَاتِ",
+      "englishName": "Al-Aadiyaat",
+      "englishNameTranslation": "The Chargers",
+      "numberOfAyahs": 11,
+      "revelationType": "Meccan",
+      "revelationOrder": 14
+    },
+    {
+      "number": 101,
+      "slug": "al-qaari-a",
+      "name": "سُورَةُ القَارِعَةِ",
+      "englishName": "Al-Qaari'a",
+      "englishNameTranslation": "The Calamity",
+      "numberOfAyahs": 11,
+      "revelationType": "Meccan",
+      "revelationOrder": 30
+    },
+    {
+      "number": 102,
+      "slug": "at-takaathur",
+      "name": "سُورَةُ التَّكَاثُرِ",
+      "englishName": "At-Takaathur",
+      "englishNameTranslation": "Competition",
+      "numberOfAyahs": 8,
+      "revelationType": "Meccan",
+      "revelationOrder": 16
+    },
+    {
+      "number": 103,
+      "slug": "al-asr",
+      "name": "سُورَةُ العَصۡرِ",
+      "englishName": "Al-Asr",
+      "englishNameTranslation": "The Declining Day, Epoch",
+      "numberOfAyahs": 3,
+      "revelationType": "Meccan",
+      "revelationOrder": 13
+    },
+    {
+      "number": 104,
+      "slug": "al-humaza",
+      "name": "سُورَةُ الهُمَزَةِ",
+      "englishName": "Al-Humaza",
+      "englishNameTranslation": "The Traducer",
+      "numberOfAyahs": 9,
+      "revelationType": "Meccan",
+      "revelationOrder": 32
+    },
+    {
+      "number": 105,
+      "slug": "al-fil",
+      "name": "سُورَةُ الفِيلِ",
+      "englishName": "Al-Fil",
+      "englishNameTranslation": "The Elephant",
+      "numberOfAyahs": 5,
+      "revelationType": "Meccan",
+      "revelationOrder": 19
+    },
+    {
+      "number": 106,
+      "slug": "quraish",
+      "name": "سُورَةُ قُرَيۡشٍ",
+      "englishName": "Quraish",
+      "englishNameTranslation": "Quraysh",
+      "numberOfAyahs": 4,
+      "revelationType": "Meccan",
+      "revelationOrder": 29
+    },
+    {
+      "number": 107,
+      "slug": "al-maa-un",
+      "name": "سُورَةُ المَاعُونِ",
+      "englishName": "Al-Maa'un",
+      "englishNameTranslation": "Almsgiving",
+      "numberOfAyahs": 7,
+      "revelationType": "Meccan",
+      "revelationOrder": 17
+    },
+    {
+      "number": 108,
+      "slug": "al-kawthar",
+      "name": "سُورَةُ الكَوۡثَرِ",
+      "englishName": "Al-Kawthar",
+      "englishNameTranslation": "Abundance",
+      "numberOfAyahs": 3,
+      "revelationType": "Meccan",
+      "revelationOrder": 15
+    },
+    {
+      "number": 109,
+      "slug": "al-kaafiroon",
+      "name": "سُورَةُ الكَافِرُونَ",
+      "englishName": "Al-Kaafiroon",
+      "englishNameTranslation": "The Disbelievers",
+      "numberOfAyahs": 6,
+      "revelationType": "Meccan",
+      "revelationOrder": 18
+    },
+    {
+      "number": 110,
+      "slug": "an-nasr",
+      "name": "سُورَةُ النَّصۡرِ",
+      "englishName": "An-Nasr",
+      "englishNameTranslation": "Divine Support",
+      "numberOfAyahs": 3,
+      "revelationType": "Medinan",
+      "revelationOrder": 114
+    },
+    {
+      "number": 111,
+      "slug": "al-masad",
+      "name": "سُورَةُ المَسَدِ",
+      "englishName": "Al-Masad",
+      "englishNameTranslation": "The Palm Fibre",
+      "numberOfAyahs": 5,
+      "revelationType": "Meccan",
+      "revelationOrder": 6
+    },
+    {
+      "number": 112,
+      "slug": "al-ikhlaas",
+      "name": "سُورَةُ الإِخۡلَاصِ",
+      "englishName": "Al-Ikhlaas",
+      "englishNameTranslation": "Sincerity",
+      "numberOfAyahs": 4,
+      "revelationType": "Meccan",
+      "revelationOrder": 22
+    },
+    {
+      "number": 113,
+      "slug": "al-falaq",
+      "name": "سُورَةُ الفَلَقِ",
+      "englishName": "Al-Falaq",
+      "englishNameTranslation": "The Dawn",
+      "numberOfAyahs": 5,
+      "revelationType": "Meccan",
+      "revelationOrder": 20
+    },
+    {
+      "number": 114,
+      "slug": "an-naas",
+      "name": "سُورَةُ النَّاسِ",
+      "englishName": "An-Naas",
+      "englishNameTranslation": "Mankind",
+      "numberOfAyahs": 6,
+      "revelationType": "Meccan",
+      "revelationOrder": 21
+    }
+  ],
+  "juzs": [
+    {
+      "number": 1,
+      "surah": 1,
+      "ayah": 1,
+      "surahName": "Al-Faatiha",
+      "surahSlug": "al-faatiha",
+      "arabicName": "سُورَةُ ٱلْفَاتِحَةِ"
+    },
+    {
+      "number": 2,
+      "surah": 2,
+      "ayah": 142,
+      "surahName": "Al-Baqara",
+      "surahSlug": "al-baqara",
+      "arabicName": "سُورَةُ البَقَرَةِ"
+    },
+    {
+      "number": 3,
+      "surah": 2,
+      "ayah": 253,
+      "surahName": "Al-Baqara",
+      "surahSlug": "al-baqara",
+      "arabicName": "سُورَةُ البَقَرَةِ"
+    },
+    {
+      "number": 4,
+      "surah": 3,
+      "ayah": 93,
+      "surahName": "Aal-i-Imraan",
+      "surahSlug": "aal-i-imraan",
+      "arabicName": "سُورَةُ آلِ عِمۡرَانَ"
+    },
+    {
+      "number": 5,
+      "surah": 4,
+      "ayah": 24,
+      "surahName": "An-Nisaa",
+      "surahSlug": "an-nisaa",
+      "arabicName": "سُورَةُ النِّسَاءِ"
+    },
+    {
+      "number": 6,
+      "surah": 4,
+      "ayah": 148,
+      "surahName": "An-Nisaa",
+      "surahSlug": "an-nisaa",
+      "arabicName": "سُورَةُ النِّسَاءِ"
+    },
+    {
+      "number": 7,
+      "surah": 5,
+      "ayah": 82,
+      "surahName": "Al-Maaida",
+      "surahSlug": "al-maaida",
+      "arabicName": "سُورَةُ المَائـِدَةِ"
+    },
+    {
+      "number": 8,
+      "surah": 6,
+      "ayah": 111,
+      "surahName": "Al-An'aam",
+      "surahSlug": "al-an-aam",
+      "arabicName": "سُورَةُ الأَنۡعَامِ"
+    },
+    {
+      "number": 9,
+      "surah": 7,
+      "ayah": 88,
+      "surahName": "Al-A'raaf",
+      "surahSlug": "al-a-raaf",
+      "arabicName": "سُورَةُ الأَعۡرَافِ"
+    },
+    {
+      "number": 10,
+      "surah": 8,
+      "ayah": 41,
+      "surahName": "Al-Anfaal",
+      "surahSlug": "al-anfaal",
+      "arabicName": "سُورَةُ الأَنفَالِ"
+    },
+    {
+      "number": 11,
+      "surah": 9,
+      "ayah": 93,
+      "surahName": "At-Tawba",
+      "surahSlug": "at-tawba",
+      "arabicName": "سُورَةُ التَّوۡبَةِ"
+    },
+    {
+      "number": 12,
+      "surah": 11,
+      "ayah": 6,
+      "surahName": "Hud",
+      "surahSlug": "hud",
+      "arabicName": "سُورَةُ هُودٍ"
+    },
+    {
+      "number": 13,
+      "surah": 12,
+      "ayah": 53,
+      "surahName": "Yusuf",
+      "surahSlug": "yusuf",
+      "arabicName": "سُورَةُ يُوسُفَ"
+    },
+    {
+      "number": 14,
+      "surah": 15,
+      "ayah": 1,
+      "surahName": "Al-Hijr",
+      "surahSlug": "al-hijr",
+      "arabicName": "سُورَةُ الحِجۡرِ"
+    },
+    {
+      "number": 15,
+      "surah": 17,
+      "ayah": 1,
+      "surahName": "Al-Israa",
+      "surahSlug": "al-israa",
+      "arabicName": "سُورَةُ الإِسۡرَاءِ"
+    },
+    {
+      "number": 16,
+      "surah": 18,
+      "ayah": 75,
+      "surahName": "Al-Kahf",
+      "surahSlug": "al-kahf",
+      "arabicName": "سُورَةُ الكَهۡفِ"
+    },
+    {
+      "number": 17,
+      "surah": 21,
+      "ayah": 1,
+      "surahName": "Al-Anbiyaa",
+      "surahSlug": "al-anbiyaa",
+      "arabicName": "سُورَةُ الأَنبِيَاءِ"
+    },
+    {
+      "number": 18,
+      "surah": 23,
+      "ayah": 1,
+      "surahName": "Al-Muminoon",
+      "surahSlug": "al-muminoon",
+      "arabicName": "سُورَةُ المُؤۡمِنُونَ"
+    },
+    {
+      "number": 19,
+      "surah": 25,
+      "ayah": 21,
+      "surahName": "Al-Furqaan",
+      "surahSlug": "al-furqaan",
+      "arabicName": "سُورَةُ الفُرۡقَانِ"
+    },
+    {
+      "number": 20,
+      "surah": 27,
+      "ayah": 56,
+      "surahName": "An-Naml",
+      "surahSlug": "an-naml",
+      "arabicName": "سُورَةُ النَّمۡلِ"
+    },
+    {
+      "number": 21,
+      "surah": 29,
+      "ayah": 46,
+      "surahName": "Al-Ankaboot",
+      "surahSlug": "al-ankaboot",
+      "arabicName": "سُورَةُ العَنكَبُوتِ"
+    },
+    {
+      "number": 22,
+      "surah": 33,
+      "ayah": 31,
+      "surahName": "Al-Ahzaab",
+      "surahSlug": "al-ahzaab",
+      "arabicName": "سُورَةُ الأَحۡزَابِ"
+    },
+    {
+      "number": 23,
+      "surah": 36,
+      "ayah": 28,
+      "surahName": "Yaseen",
+      "surahSlug": "yaseen",
+      "arabicName": "سُورَةُ يسٓ"
+    },
+    {
+      "number": 24,
+      "surah": 39,
+      "ayah": 32,
+      "surahName": "Az-Zumar",
+      "surahSlug": "az-zumar",
+      "arabicName": "سُورَةُ الزُّمَرِ"
+    },
+    {
+      "number": 25,
+      "surah": 41,
+      "ayah": 47,
+      "surahName": "Fussilat",
+      "surahSlug": "fussilat",
+      "arabicName": "سُورَةُ فُصِّلَتۡ"
+    },
+    {
+      "number": 26,
+      "surah": 46,
+      "ayah": 1,
+      "surahName": "Al-Ahqaf",
+      "surahSlug": "al-ahqaf",
+      "arabicName": "سُورَةُ الأَحۡقَافِ"
+    },
+    {
+      "number": 27,
+      "surah": 51,
+      "ayah": 31,
+      "surahName": "Adh-Dhaariyat",
+      "surahSlug": "adh-dhaariyat",
+      "arabicName": "سُورَةُ الذَّارِيَاتِ"
+    },
+    {
+      "number": 28,
+      "surah": 58,
+      "ayah": 1,
+      "surahName": "Al-Mujaadila",
+      "surahSlug": "al-mujaadila",
+      "arabicName": "سُورَةُ المُجَادلَةِ"
+    },
+    {
+      "number": 29,
+      "surah": 67,
+      "ayah": 1,
+      "surahName": "Al-Mulk",
+      "surahSlug": "al-mulk",
+      "arabicName": "سُورَةُ المُلۡكِ"
+    },
+    {
+      "number": 30,
+      "surah": 78,
+      "ayah": 1,
+      "surahName": "An-Naba",
+      "surahSlug": "an-naba",
+      "arabicName": "سُورَةُ النَّبَإِ"
+    }
+  ],
+  "sajdas": [
+    {
+      "index": 1,
+      "surah": 7,
+      "ayah": 206,
+      "surahName": "Al-A'raaf",
+      "surahSlug": "al-a-raaf",
+      "arabicName": "سُورَةُ الأَعۡرَافِ",
+      "type": "recommended"
+    },
+    {
+      "index": 2,
+      "surah": 13,
+      "ayah": 15,
+      "surahName": "Ar-Ra'd",
+      "surahSlug": "ar-ra-d",
+      "arabicName": "سُورَةُ الرَّعۡدِ",
+      "type": "recommended"
+    },
+    {
+      "index": 3,
+      "surah": 16,
+      "ayah": 50,
+      "surahName": "An-Nahl",
+      "surahSlug": "an-nahl",
+      "arabicName": "سُورَةُ النَّحۡلِ",
+      "type": "recommended"
+    },
+    {
+      "index": 4,
+      "surah": 17,
+      "ayah": 109,
+      "surahName": "Al-Israa",
+      "surahSlug": "al-israa",
+      "arabicName": "سُورَةُ الإِسۡرَاءِ",
+      "type": "recommended"
+    },
+    {
+      "index": 5,
+      "surah": 19,
+      "ayah": 58,
+      "surahName": "Maryam",
+      "surahSlug": "maryam",
+      "arabicName": "سُورَةُ مَرۡيَمَ",
+      "type": "recommended"
+    },
+    {
+      "index": 6,
+      "surah": 22,
+      "ayah": 18,
+      "surahName": "Al-Hajj",
+      "surahSlug": "al-hajj",
+      "arabicName": "سُورَةُ الحَجِّ",
+      "type": "recommended"
+    },
+    {
+      "index": 7,
+      "surah": 22,
+      "ayah": 77,
+      "surahName": "Al-Hajj",
+      "surahSlug": "al-hajj",
+      "arabicName": "سُورَةُ الحَجِّ",
+      "type": "recommended"
+    },
+    {
+      "index": 8,
+      "surah": 25,
+      "ayah": 60,
+      "surahName": "Al-Furqaan",
+      "surahSlug": "al-furqaan",
+      "arabicName": "سُورَةُ الفُرۡقَانِ",
+      "type": "recommended"
+    },
+    {
+      "index": 9,
+      "surah": 27,
+      "ayah": 26,
+      "surahName": "An-Naml",
+      "surahSlug": "an-naml",
+      "arabicName": "سُورَةُ النَّمۡلِ",
+      "type": "recommended"
+    },
+    {
+      "index": 10,
+      "surah": 32,
+      "ayah": 15,
+      "surahName": "As-Sajda",
+      "surahSlug": "as-sajda",
+      "arabicName": "سُورَةُ السَّجۡدَةِ",
+      "type": "obligatory"
+    },
+    {
+      "index": 11,
+      "surah": 38,
+      "ayah": 24,
+      "surahName": "Saad",
+      "surahSlug": "saad",
+      "arabicName": "سُورَةُ صٓ",
+      "type": "recommended"
+    },
+    {
+      "index": 12,
+      "surah": 41,
+      "ayah": 38,
+      "surahName": "Fussilat",
+      "surahSlug": "fussilat",
+      "arabicName": "سُورَةُ فُصِّلَتۡ",
+      "type": "obligatory"
+    },
+    {
+      "index": 13,
+      "surah": 53,
+      "ayah": 62,
+      "surahName": "An-Najm",
+      "surahSlug": "an-najm",
+      "arabicName": "سُورَةُ النَّجۡمِ",
+      "type": "obligatory"
+    },
+    {
+      "index": 14,
+      "surah": 84,
+      "ayah": 21,
+      "surahName": "Al-Inshiqaaq",
+      "surahSlug": "al-inshiqaaq",
+      "arabicName": "سُورَةُ الانشِقَاقِ",
+      "type": "recommended"
+    },
+    {
+      "index": 15,
+      "surah": 96,
+      "ayah": 19,
+      "surahName": "Al-Alaq",
+      "surahSlug": "al-alaq",
+      "arabicName": "سُورَةُ العَلَقِ",
+      "type": "obligatory"
+    }
+  ]
+}

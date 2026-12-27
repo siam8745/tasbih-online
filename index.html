@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#06140f" />
+    <meta
+      name="description"
+      content="Free digital tasbih counter for daily dhikr and remembrance, with the full Quran in nine translations, Qibla compass, dhikr library, history, and offline PWA support."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Noto+Sans+Bengali:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <title>Online Tasbih Counter — Free Digital Tasbeeh &amp; Dhikr | Tasbih Online</title>
+    <script>
+      try {
+        const raw = localStorage.getItem('tasbih_settings_boot');
+        if (raw) {
+          const s = JSON.parse(raw);
+          const root = document.documentElement;
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const theme = s.theme === 'system' ? (prefersDark ? 'dark' : 'light') : (s.theme || 'dark');
+          root.classList.remove('dark', 'light');
+          root.classList.add(theme);
+          if (s.highContrast) root.classList.add('hc');
+          if (s.reducedMotion) root.classList.add('reduce-motion');
+          if (s.language === 'ur') {
+            root.setAttribute('dir', 'rtl');
+            root.setAttribute('lang', 'ur');
+          } else if (s.language) {
+            root.setAttribute('dir', 'ltr');
+            root.setAttribute('lang', s.language);
+          }
+          const metaTheme = document.querySelector('meta[name="theme-color"]');
+          if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#06140f' : '#f5f6f1');
+        }
+      } catch (e) {}
+      window.addEventListener('error', function (ev) {
+        var root = document.getElementById('root');
+        var isBooting = root && (!root.dataset || root.dataset.mounted !== 'true');
+        if (!isBooting) return;
+        var target = ev.target || ev.srcElement;
+        var resourceUrl = target && (target.src || target.href);
+        var msg = ev.message || (resourceUrl ? 'Failed to load ' + resourceUrl : 'Unable to start application.');
+        root.innerHTML = '<div style="min-height:100vh;background:#06140f;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;color:#f2f0e7;font-family:system-ui,sans-serif">' +
+          '<div style="font-size:18px;font-weight:600;margin-bottom:8px">Tasbih Online could not start</div>' +
+          '<div style="font-size:13px;color:#a3b4a8;max-width:340px;margin-bottom:16px;word-break:break-word">' + String(msg).replace(/</g, '&lt;') + '</div>' +
+          '<button onclick="if(window.caches){caches.keys().then(function(ks){return Promise.all(ks.map(function(k){return caches.delete(k)}))}).finally(function(){if(navigator.serviceWorker){navigator.serviceWorker.getRegistrations().then(function(rs){return Promise.all(rs.map(function(r){return r.unregister()}))}).finally(function(){location.reload()})}else{location.reload()}})}else{location.reload()}" style="background:#16d6a0;color:#04140d;border:none;border-radius:12px;padding:10px 20px;font-weight:600;cursor:pointer">Clear cache &amp; reload</button>' +
+        '</div>';
+      }, true);
+    </script>
+  </head>
+  <body style="background:#06140f;color:#f2f0e7">
+    <div id="root">
+      <div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:system-ui,sans-serif;color:#a3b4a8;font-size:14px">
+        <div style="width:28px;height:28px;border:2px solid #1c382c;border-top-color:#16d6a0;border-radius:50%;margin-bottom:12px"></div>
+        Loading Tasbih Online…
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
